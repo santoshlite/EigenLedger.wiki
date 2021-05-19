@@ -1,5 +1,3 @@
-# **Welcome to the Trafalgar wiki!**
-
 _Note: Trafalgar will soon be renamed..._
 
 ## New stuff coming soon 🍌
