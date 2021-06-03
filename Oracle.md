@@ -112,7 +112,7 @@ It uses the predictions generated precedently and the weights you gave to the En
 
 ## How to change the number of days to predict?
 
-The default mode makes predictions for the next 30 days. If you want to extend this period, you'll have to do:
+The default mode makes splits training and testing with 70/30, so you won't have any overfitting problems. The number of days predicted will represent the 30% and so it will depend on the number of days you gave as input (start_date - today). If you want to choose this period yourself, you'll have to do:
 
 ```
 oracle(portfolio, prediction_days= number_of_days_you_want)
