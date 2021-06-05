@@ -1,4 +1,4 @@
-## How to use Engine for portfolio analytics
+## How to use Empyrial for portfolio analytics
 
 <br />
 
