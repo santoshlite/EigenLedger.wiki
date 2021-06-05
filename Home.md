@@ -1,11 +1,11 @@
 # Welcome to Empyrial's wiki
 
-<br><br><br><br>
+<br><br>
 <div align="center">
 <img src="https://i.ibb.co/RjLg9VV/logo.png"/>
-<br><br><br><br><br><br>
+<br><br><br>
   
-![](https://img.shields.io/badge/Downloads-6.1k-brightgreen)
+![](https://img.shields.io/badge/Downloads-7.2k-brightgreen)
 ![](https://img.shields.io/badge/license-MIT-orange)
 ![](https://img.shields.io/badge/version-0.2.7-blueviolet)
 ![](https://img.shields.io/badge/language-python🐍-blue)
@@ -15,7 +15,7 @@
   
  </div>
  
-<br><br>
+<br>
 
   
 Empyrial is a Python-based **open-source quantitative investment** library dedicated to **financial institutions** and **retail investors**, officially released in Mars 2021. Already used by **thousands of people working in the finance industry**, Empyrial aims to become an all-in-one platform for **portfolio management**, **analysis**, and **optimization**.
@@ -24,6 +24,7 @@ Empyrial **empowers portfolio management** by bringing different financial appro
 
 With Empyrial, you can easily analyze security or a portfolio with these different approaches and **get the best insights from it**.
 
+<br>
 
 <div align="center">
   
