@@ -1,4 +1,4 @@
-# Welcome to Empyrial's wiki
+# Welcome to Empyrial's doc 🤗
 
 <br><br>
 <div align="center">
