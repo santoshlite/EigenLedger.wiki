@@ -30,8 +30,9 @@ With Empyrial, you can easily analyze security or a portfolio with these differe
 | Table of Contents 📖 | 
 | --                     
 | 1. [Home](https://github.com/ssantoshp/Empyrial/wiki) | 
-| 2. [Use Engine](https://github.com/ssantoshp/Empyrial/wiki/Engine) | 
-| 3. [Use Oracle](https://github.com/ssantoshp/Empyrial/wiki/Oracle) |
+| 2. [Empyrial (portfolio analytics)](https://github.com/ssantoshp/Empyrial/wiki/Empyrial) | 
+| 3. [Oracle (prediction generation)](https://github.com/ssantoshp/Empyrial/wiki/Oracle) |
+| 4. [Fundlens (fundamental analysis)](https://github.com/ssantoshp/Empyrial/wiki/Fundlens) |
 
 	
 </div>
