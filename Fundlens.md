@@ -12,7 +12,7 @@ portfolio = Engine(
                   benchmark = ["SPY"] #optional
 )
 
-empyrial(portfolio)
+fundlens(portfolio)
 ```
 
 
@@ -29,6 +29,7 @@ empyrial(portfolio)
 Output:
 
 <div align="center">
-  
+
+  <img src="https://i.ibb.co/QHbY1n3/2021-06-06-01h18-48.png"/>
 
  </div>
